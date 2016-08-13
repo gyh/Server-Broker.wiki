@@ -28,8 +28,9 @@ input示例
         "passwd": "123456"
     }
 }`
+
 output示例
-{
+`{
     "code": "12",
     "message": "登录成功",
     "data": {
@@ -38,7 +39,7 @@ output示例
         "passwd": "123456",
         "nickName": "gyh"
     }
-}
+}`
 ## 注册接口
 ### 输入
 ### 输出
