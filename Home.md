@@ -30,7 +30,7 @@ input示例
 }`
 
 output示例
-`{
+<code>{
     "code": "12",
     "message": "登录成功",
     "data": {
@@ -39,7 +39,7 @@ output示例
         "passwd": "123456",
         "nickName": "gyh"
     }
-}`
+}</code>
 ## 注册接口
 ### 输入
 ### 输出
