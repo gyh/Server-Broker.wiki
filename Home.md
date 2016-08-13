@@ -24,10 +24,11 @@ data:
 input示例
 <pre>
 <code>{
-"data": {
+"data": 
+{
 "mobile": "13240128396",
 "passwd": "123456"
-    }
+}
 }</code>
 </pre>
 
