@@ -22,12 +22,12 @@ data:
 }
 ### 示例
 input示例
-{
+`{
     "data": {
         "mobile": "13240128396",
         "passwd": "123456"
     }
-}
+}`
 output示例
 {
     "code": "12",
